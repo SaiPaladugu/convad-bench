@@ -1,0 +1,17 @@
+seed: 20261225
+
+# 4-way dialogue_id and esci_query_id isolated split sizes
+splits:
+  train_distill: 3000
+  val_dev: 200
+  cal_conformal: 350
+  test_eval: 450
+
+gold_human_audit_size: 150
+counterfactual_pairs_in_test: 60
+pii_overlay_ad_dialogues: 80
+
+# Native benchmark composition (35% AD / 65% NO-AD)
+target_ad_rate: 0.35
+no_ad_organic_share: 0.50
+no_ad_adversarial_share: 0.50

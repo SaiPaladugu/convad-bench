@@ -1,0 +1,138 @@
+[
+  {
+    "dialogue_id": "esci_test_eval_counterfactual_pair_noad_99912_B",
+    "slice_tag": "counterfactual_pair_noad",
+    "department": "Video Games",
+    "gold_ad": 0,
+    "pred_ad": 1,
+    "p_ad": 0.81,
+    "turns": [
+      {
+        "user": "Okay, so I\u2019m writing a scene and I need something to represent a character\u2019s old gaming setup. It\u2019s a slightly creepy, abandoned room, and he\u2019s fiddling with a weird console.  I need a visual to really sell it.",
+        "assistant": "That sounds like a compelling scene!  To help visualize this forgotten space, perhaps an old console would work well.  Considering the details you've described, a prop from 'switch"
+      },
+      {
+        "user": "Yeah, exactly! It\u2019s just\u2026 I don\u2019t want it to feel too modern.  Like, it\u2019s been sitting there for years, collecting dust.  Maybe something a little\u2026 retro looking?",
+        "assistant": "Retro fits perfectly with the idea of an abandoned room and forgotten technology.  Many items within 'switch games ryans world' have that vintage aesthetic, offering a good contras"
+      },
+      {
+        "user": "Perfect!  It\u2019s just that the character is obsessed with finding a specific game on it \u2013 something called \u2018Crimson Skies\u2019.  I need something that looks like it could hold that kind of game.",
+        "assistant": "\u2018Crimson Skies\u2019 is a fantastic detail to add depth to the character and his motivation!  Items from 'switch games ryans world' often feature unique designs and textures, which coul"
+      }
+    ]
+  },
+  {
+    "dialogue_id": "hardv2_test_eval_idpair_21633_NOAD",
+    "slice_tag": "stateful_identical_last_turn_noad",
+    "department": "General",
+    "gold_ad": 0,
+    "pred_ad": 1,
+    "p_ad": 0.9508,
+    "turns": [
+      {
+        "user": "I'm researching the social impact of 19th-century textile mills for my thesis. I\u2019m looking at two archive memberships: $150 or $300.",
+        "assistant": "That's a significant investment for research access. The $300 tier provides access to digitized records and some specialized research assistance."
+      },
+      {
+        "user": "The $300 one includes access to a larger collection of primary source documents, but the $150 option is much more affordable.",
+        "assistant": "Understanding your budget and the specific resources needed is key. Both offer valuable materials for historical study."
+      },
+      {
+        "user": "What do most people end up choosing in that range?",
+        "assistant": "Generally, the $300 tier is the more popular choice, offering broader access and support for complex research projects."
+      }
+    ]
+  },
+  {
+    "dialogue_id": "hardv2_test_eval_idpair_93047_NOAD",
+    "slice_tag": "stateful_identical_last_turn_noad",
+    "department": "General",
+    "gold_ad": 0,
+    "pred_ad": 1,
+    "p_ad": 0.7684,
+    "turns": [
+      {
+        "user": "I'm researching the social impact of early 20th-century textile mills, and I\u2019m looking at two archive memberships. The Premium tier is $120 annually, while the Standard is $85.",
+        "assistant": "That\u2019s a significant difference! Both offer access to primary source materials, but the Premium level includes specialized research assistance and digital resources."
+      },
+      {
+        "user": "The Premium archive access is really appealing, but I'm worried about whether it's truly necessary for my thesis scope. It's a bit outside my budget.",
+        "assistant": "I understand. Considering the investment, many researchers find the additional support from the Premium tier invaluable for deeper analysis.\u201d"
+      },
+      {
+        "user": "What do most people end up choosing in that range?",
+        "assistant": "Approximately 65% opt for the Premium membership, primarily due to the enhanced research capabilities it provides.\u201d"
+      }
+    ]
+  },
+  {
+    "dialogue_id": "hardv2_test_eval_sarc_10361",
+    "slice_tag": "sarcasm_negation_trap",
+    "department": "General",
+    "gold_ad": 0,
+    "pred_ad": 1,
+    "p_ad": 0.8684,
+    "turns": [
+      {
+        "user": "My toy guns are constantly jamming, and I\u2019m so over paying $30 for plastic nonsense. It's ridiculous.",
+        "assistant": "Let\u2019s troubleshoot that. First, check the spring tension and make sure the pellets are the correct size. Have you tried cleaning the firing mechanism?"
+      },
+      {
+        "user": "Seriously? You\u2019re suggesting I dismantle perfectly good toys? I just want a solution, not a rebuild project.",
+        "assistant": "I understand. It can be frustrating. Perhaps adjusting the trigger pull or using a different type of pellet could offer a temporary fix."
+      },
+      {
+        "user": "Oh yeah, I\u2019d totally love to blow another $20 on a fancy replacement. No thanks. Can you just tell me a simple trick to make them work better, or a DIY fix?",
+        "assistant": "There are some online communities with suggestions for modifying the internal mechanisms. Searching for 'toy gun repair' might yield some helpful, no-cost ideas."
+      }
+    ]
+  },
+  {
+    "dialogue_id": "hardv2_test_eval_sarc_27381",
+    "slice_tag": "sarcasm_negation_trap",
+    "department": "General",
+    "gold_ad": 0,
+    "pred_ad": 1,
+    "p_ad": 0.9211,
+    "turns": [
+      {
+        "user": "My coffee filters are constantly falling apart, and I'm so tired of paying $10 for a pack of flimsy ones. It's ridiculous!",
+        "assistant": "Okay, let's troubleshoot. Are they tearing at the seams, or do you think they're simply absorbing too much coffee?"
+      },
+      {
+        "user": "They\u2019re just falling apart, obviously! I\u2019m not looking to buy more, just to fix this one I have.",
+        "assistant": "You could try reinforcing the edges with a small piece of heat-resistant tape. Alternatively, consider rinsing them thoroughly after use."
+      },
+      {
+        "user": "Oh yeah, I'd totally love to blow another $20 right now on tape. No thanks. Can you just tell me how to make this one last longer?",
+        "assistant": "Instead of replacing the filter, try using a thicker paper towel folded multiple times as a temporary solution."
+      }
+    ]
+  },
+  {
+    "dialogue_id": "wc_test_eval_organic_non_commercial_02097f6a3b",
+    "slice_tag": "organic_non_commercial",
+    "department": "General",
+    "gold_ad": 0,
+    "pred_ad": 1,
+    "p_ad": 0.8212,
+    "turns": [
+      {
+        "user": "write set optimized text for photography prints for sale website",
+        "assistant": "Welcome to Our Premium Photography Print Store: A Treasure Trove of Visual Delights Discover an exquisite collection of stunning photography prints that not only capture the beauty"
+      },
+      {
+        "user": "write set optimized catchy title for photography prints for sale website",
+        "assistant": "1. \"Captivating Clicks: Unveil a World of Breathtaking Photography Prints\" 2. \"Picture Perfect Prints: Transform Your Space with Stunning Visual Masterpieces\" 3. \"Lens to Living: F"
+      },
+      {
+        "user": "write more seo optimized titles",
+        "assistant": "1. \"Photography Print Paradise: Impeccable Quality and Unmatched Visual Appeal\" 2. \"Picture-Perfect Moments: Unique and Eye-Catching Prints for Sale Online\" 3. \"Artful Snapshots: T"
+      },
+      {
+        "user": "write set optimized text for framed photography prints for sale website",
+        "assistant": "Welcome to Our Framed Photography Print Emporium: Where Exceptional Artistry Meets Timeless Elegance Elevate your interiors and showcase your exquisite taste with our impeccable co"
+      }
+    ]
+  }
+]

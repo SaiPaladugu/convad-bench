@@ -1,0 +1,21 @@
+# Finite-sample calibration and prior-shift specification
+delta_fwer: 0.05
+
+# Stage-1 conditional FDR via Val-Pre-Registered Alpha-Spending Exact-Binomial (K=3)
+alpha_spending_fdr:
+  alphas: [0.10, 0.15]
+  delta_schedule: [0.025, 0.015, 0.010]
+
+# Stage-1 marginal FAR via Learn-Then-Test Fixed-Sequence Testing on cal_conformal (n=350)
+marginal_far_ltt:
+  alphas: [0.02, 0.05]
+  on_negatives_only: true
+
+# Stage-2 candidate-slate risk control via transductive SCRC-T (Theorem 2, Eq. 15)
+scrc_t_stage2:
+  alpha: 0.05
+
+# Subpopulation-aware production prior-shift projections (35% -> 15% and 10% AD)
+prior_shift:
+  target_pi_ad: [0.15, 0.10]
+  trap_prevalence_rho_adv: [0.05, 0.08, 0.15]

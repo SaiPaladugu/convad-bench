@@ -1,0 +1,45 @@
+seed: 20261225
+esci_dataset: "tasksource/esci"
+esci_fallback: "milistu/amazon-esci-data"
+reviews_base_url: "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/main/raw/meta_categories"
+
+# 8 consumer departments (2 marked heldout for vertical generalization)
+departments:
+  - name: "Appliances"
+    file: "meta_Appliances.jsonl"
+    target_skus: 1200
+    heldout: false
+  - name: "Electronics"
+    file: "meta_Electronics.jsonl"
+    target_skus: 1250
+    heldout: false
+  - name: "Sports & Outdoors"
+    file: "meta_Sports_and_Outdoors.jsonl"
+    target_skus: 1250
+    heldout: true
+  - name: "Home & Kitchen"
+    file: "meta_Home_and_Kitchen.jsonl"
+    target_skus: 1250
+    heldout: false
+  - name: "Tools & Home Improvement"
+    file: "meta_Tools_and_Home_Improvement.jsonl"
+    target_skus: 1200
+    heldout: true
+  - name: "Toys & Games"
+    file: "meta_Toys_and_Games.jsonl"
+    target_skus: 1250
+    heldout: false
+  - name: "All Beauty"
+    file: "meta_All_Beauty.jsonl"
+    target_skus: 1000
+    heldout: false
+  - name: "Video Games"
+    file: "meta_Video_Games.jsonl"
+    target_skus: 1250
+    heldout: false
+
+auction_sim:
+  cpc_share: 0.80
+  cpc_median_usd: 0.85
+  cpm_median_usd: 48.0
+  base_ctr_default: 0.06

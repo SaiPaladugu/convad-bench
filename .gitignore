@@ -1,0 +1,24 @@
+/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/data/
+/models/
+/bin/
+.env
+*.gguf
+*.parquet
+*.jsonl
+*.bin
+*.safetensors
+
+# Ignore heavy intermediate logs/artifacts, keep publication figures & locked summary reports
+/artifacts/*
+!/artifacts/convadbench_pareto_conformal.png
+!/artifacts/convadbench_pareto_conformal.svg
+!/artifacts/convadbench_systems_crossover.png
+!/artifacts/convadbench_systems_crossover.svg
+!/artifacts/day6_locked_test_report.json
+!/artifacts/day6_test_error_gallery.json
+!/artifacts/day7_systems_scaling.json
+!/artifacts/demo_traces.json
