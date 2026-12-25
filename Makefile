@@ -47,5 +47,8 @@ plots:
 export-demo:
 	$(PYTHON) scripts/09_export_demo_traces.py
 
+publish-hf:
+	$(PYTHON) scripts/10_publish_hf.py --namespace SaiPaladugu
+
 verify: test
 	$(PYTHON) -c "import json; d=json.load(open('artifacts/day6_locked_test_report.json')); print('Verified locked test_eval systems:', len(d['leaderboard']))"
