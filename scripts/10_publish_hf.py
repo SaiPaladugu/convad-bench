@@ -107,7 +107,7 @@ Apache-2.0 distilled models for decoupled conversational ad orchestration (`NO-A
 
 - **Code & Technical Report:** https://github.com/SaiPaladugu/convad-bench
 - **Live Split-Screen Sidecar Demo:** https://saipaladugu.com/convad
-- **Dataset:** https://huggingface.co/datasets/SaiPaladugu/ConvAdBench
+- **Dataset:** https://huggingface.co/datasets/paladugu/ConvAdBench
 
 ## Locked `test_eval` (`n = 550`, RTX 3070 Ti SM 8.6)
 
@@ -196,7 +196,7 @@ def stage_models(root: Path, stage_dir: Path) -> list[Path]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Stage and publish ConvAdBench to HuggingFace Hub.")
-    parser.add_argument("--namespace", default="SaiPaladugu", help="HF username or org")
+    parser.add_argument("--namespace", default="paladugu", help="HF username or org")
     parser.add_argument("--dataset-repo", default="ConvAdBench", help="HF dataset repo name")
     parser.add_argument("--model-repo", default="convad-sidecar-weights", help="HF model repo name")
     parser.add_argument("--dry-run", action="store_true", help="Stage files locally without uploading")
@@ -225,7 +225,11 @@ def main() -> None:
 
     from huggingface_hub import HfApi
 
-    api = HfApi()
+    secret_file = Path.home() / ".secrets" / "hf_token.txt"
+    token = os.environ.get("HF_TOKEN") or (
+        secret_file.read_text(encoding="utf-8").strip() if secret_file.exists() else None
+    )
+    api = HfApi(token=token)
     me = api.whoami()
     ns = args.namespace or me["name"]
     ds_repo_id = f"{ns}/{args.dataset_repo}"
@@ -248,6 +252,8 @@ def main() -> None:
         commit_message="Upload distilled ModernBERT safetensors/ONNX-FP16 and Qwen3-0.6B Q8_0/Q4_K_M GGUF weights",
     )
     print(f"[published] https://huggingface.co/{mdl_repo_id}")
+
+    shutil.rmtree(stage_root, ignore_errors=True)
 
 
 if __name__ == "__main__":

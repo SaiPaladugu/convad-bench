@@ -15,7 +15,7 @@ Conversational ads break four assumptions of stateless web search and social ad 
 3. **`NO-AD` as a first-class calibrated baseline under prior shift:** Moving from a `36% AD` offline benchmark split to `10%-15%` organic commercial traffic inflates false-ad odds by `3x-5x`, and uncalibrated 4-bit quantization silently breaches `2%` tail FAR SLAs even when `AUROC = 0.9998`.
 4. **Bilateral auction spam and privacy isolation:** Mixed CPC/CPM auctions are exploitable by both 5x CPM and 5x CPC spammers unless gated by a symmetric quality ramp and convex churn cost, and generative query rewriting can leak planted PII from earlier chat turns (`2.22%` leak rate in `T-Frontier` vs `0.00%` for latent-vector retrieval).
 
-**Live interactive split-screen demo:** [`saipaladugu.com/convad`](https://saipaladugu.com/convad) | **Full technical memo:** [REPORT.md](REPORT.md)
+**Live interactive split-screen demo:** [`saipaladugu.com/convad`](https://saipaladugu.com/convad) | **Dataset:** [`huggingface.co/datasets/paladugu/ConvAdBench`](https://huggingface.co/datasets/paladugu/ConvAdBench) | **Weights:** [`huggingface.co/paladugu/convad-sidecar-weights`](https://huggingface.co/paladugu/convad-sidecar-weights) | **Technical memo:** [REPORT.md](REPORT.md)
 
 ---
 
